@@ -1,6 +1,6 @@
 This setup will share apps and sites folder to host machine so you could explore the code.
 
-## Usage
+## Setup
 Clone repository
 
 `git clone https://github.com/pipech/erpnext-docker-debian.git`
