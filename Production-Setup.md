@@ -199,7 +199,7 @@ Config mysql
 
 ## More Options
 
-* [Install custom app](https://github.com/pipech/erpnext-docker-debian/wiki/Create-ERPNext-Image-With-Custom-Apps)
-* [Backing up docker volume](https://github.com/pipech/erpnext-docker-debian/wiki/Backup-Docker-Volume)
+* [Install Custom App](https://github.com/pipech/erpnext-docker-debian/wiki/Create-ERPNext-Image-With-Custom-Apps)
+* [Backing up Docker Volume](https://github.com/pipech/erpnext-docker-debian/wiki/Backup-Docker-Volume)
 
-* [Setup up monitoring tools](https://github.com/pipech/erpnext-docker-debian/wiki/Setting-up-Monitoring-Tools)
+* [Setup Monitoring Tools](https://github.com/pipech/erpnext-docker-debian/wiki/Setting-up-Monitoring-Tools)
