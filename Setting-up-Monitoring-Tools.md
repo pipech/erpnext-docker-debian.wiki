@@ -1,6 +1,6 @@
 **Setup prometheus.yml**
 
-Setup aws key and secret key on ./production_setup/conf/prometheus-conf/prometheus.yml if you’re not using aws you colud setup node-exporter using node-exporter docker image
+Setup aws key and secret key on ./production_setup/conf/prometheus-conf/prometheus.yml if you’re not using aws you could setup node-exporter using node-exporter docker image
 
 **Setup frontend rules in monitor.yml**
 
