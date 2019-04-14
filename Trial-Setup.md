@@ -15,26 +15,21 @@ Go to web browser and access ERPNext
 
 `http://localhost:8000`
 
-User & Password
+Login Credentials
+
 * Website
 
-   `User : Administrator`
-
-   `Pass : 12345`
+      User : Administrator
+      Pass : 12345
 
 * MySQL
 
-  `User : root`
-
-  `Pass : travis`
-
-  `Hostname : localhost`
-
-  `Port : 3306`
-
-  `User : remote`
-
-  `Pass : 12345`
+      User : root
+      Pass : travis
+      Hostname : localhost
+      Port : 3306
+      User : remote
+      Pass : 12345
 
 
 ## Start, Stop Container
