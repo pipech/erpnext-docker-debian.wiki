@@ -1,6 +1,6 @@
 Start by forking this repository
 
-In production_setup/Dockerfile, in install custom app section there are two uncommented lines. Configure them as below, depending on whether you're using a private or public repo.
+In production_setup/Dockerfile, in install custom app section there are two uncommented lines. Configure them with your details.
 
 * Private Repository
   * Setup git password in production_setup/Dockerfile
