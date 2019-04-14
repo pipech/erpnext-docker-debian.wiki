@@ -39,18 +39,16 @@ Go to web browser and access ERPNext
 
 Access mysql using MySQL Workbench
 
-User & Password
+## User & Password
 * Website
 
-  `User : Administrator`
-
-  `Pass : admin`
+       User : Administrator
+       Pass : admin
 
 * MySQL
 
-  `User : root`
-
-  `Pass : mysql`
+       User : root
+       Pass : mysql
 
 
 Clean-up
@@ -66,75 +64,72 @@ Remove container using docker-compose
 
 `docker-compose down`
 
-Create new site
+## Create new site
 
 Change the user and db host from 172.x.x.x to %, it’ll make Frappe able to connect to mariadb when Frappe changes it's ip
 
 `mysql -h mariadb -uroot -pmysql < "./init.sql"`
 
-Custom-app
-Has to run this way because of in development setup Apps and Sites folder own by root user when we run bench get-app https://pipech@bitbucket.org/pipech/erpnext-thai-localize.git we will get OSError: [Errno 13] Permission denied error. This is a work around method.
+## Custom-app
 
-`bench new-app erpnext_shopify`
+Has to run this way because of in development setup Apps and Sites folder own by root user when we run `bench get-app https://pipech@bitbucket.org/pipech/erpnext-thai-localize.git` we will get `OSError: [Errno 13] Permission denied` error. This is a work around method.
 
-`cd apps && rm -rf erpnext_shopify`
-
-`git clone https://github.com/frappe/erpnext_shopify`
-
-`cd ..`
-
-`bench install-app erpnext_shopify`
-
-`bench update --build`
+    bench new-app erpnext_shopify
+    cd apps && rm -rf erpnext_shopify
+    git clone https://github.com/frappe/erpnext_shopify
+    cd ..
+    bench install-app erpnext_shopify
+    bench update --build
 
 
-Setup SocketIO for development mode
+## Setup SocketIO for development mode
+
 Add sitename to hosts name
 
-ie. 127.0.0.1 site1.loc
+ie. `127.0.0.1 site1.loc`
 
 Host name location by Operating System
 
-Windows > C:\Windows\System32\Drivers\etc\hosts
-Linux & Mac > /etc/hosts
+* Windows > C:\Windows\System32\Drivers\etc\hosts
+* Linux & Mac > /etc/hosts
 
-Then SocketIO will work if you access web site using sitename http://site1.loc:8000
+Then SocketIO will work if you access your website using it's sitename `http://site1.loc:8000`
 
-Setup auto-reload for development environment
-adding reloader_type='stat', to run_simple command in /apps/frappe/frappe/apps.py
+## Setup auto-reload for development environment
+adding `reloader_type='stat'`, to `run_simple` command in `/apps/frappe/frappe/apps.py`
 
-`def serve(port=8000, profile=False, no_reload=False, no_threading=False, site=None, sites_path='.'):`
-    `global application, _site, _sites_path`
-    `_site = site`
-    `_sites_path = sites_path`
+    def serve(port=8000, profile=False, no_reload=False, no_threading=False, site=None, sites_path='.'):
+        global application, _site, _sites_path
+        _site = site
+        _sites_path = sites_path
 
-    `from werkzeug.serving import run_simple`
+        from werkzeug.serving import run_simple
 
-    `if profile:`
-            `application = ProfilerMiddleware(application, sort_by=('cumtime', 'calls'))`
+            if profile:
+                application = ProfilerMiddleware(application, sort_by=('cumtime', 'calls'))
 
-    `if not os.environ.get('NO_STATICS'):`
-            `application = SharedDataMiddleware(application, {`
-                    `'/assets': os.path.join(sites_path, 'assets'),`
-            `})`
+            if not os.environ.get('NO_STATICS'):
+                application = SharedDataMiddleware(application, {
+                    '/assets': os.path.join(sites_path, 'assets'),
+                })
 
-            `application = StaticDataMiddleware(application, {`
-                    `'/files': os.path.abspath(sites_path)`
-            `})`
+                application = StaticDataMiddleware(application, {
+                    '/files': os.path.abspath(sites_path)
+                })
 
-    `application.debug = True`
-    `application.config = {`
-            `'SERVER_NAME': 'localhost:8000'`
-    `}`
+           application.debug = True
+           application.config = {
+               'SERVER_NAME': 'localhost:8000'
+        }
 
-    `in_test_env = os.environ.get('CI')`
-    `if in_test_env:`
-            `log = logging.getLogger('werkzeug')`
-            `log.setLevel(logging.ERROR)`
+        in_test_env = os.environ.get('CI')
+        if in_test_env:
+            log = logging.getLogger('werkzeug')
+            log.setLevel(logging.ERROR)
 
-    `run_simple('0.0.0.0', int(port), application,`
-            `reloader_type='stat',`
-            `use_reloader=False if in_test_env else not no_reload,`
-            `use_debugger=not in_test_env,`
-            `use_evalex=not in_test_env,`
-            `threaded=not no_threading)`
+        run_simple('0.0.0.0', int(port), application,
+            reloader_type='stat',
+            use_reloader=False if in_test_env else not no_reload,
+            use_debugger=not in_test_env,
+            use_evalex=not in_test_env,
+            threaded=not no_threading)
