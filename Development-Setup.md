@@ -1,6 +1,6 @@
 This setup will share apps and sites folder to host machine so you could explore the code.
 
-## Setup
+## Installation
 Clone repository
 
 `git clone https://github.com/pipech/erpnext-docker-debian.git`
@@ -39,7 +39,7 @@ Go to web browser and access ERPNext
 
 Access mysql using MySQL Workbench
 
-## User & Password
+## Login Credentials
 * Website
 
        User : Administrator
