@@ -51,16 +51,17 @@ Access mysql using MySQL Workbench
        Pass : mysql
 
 
-Clean-up
-Stop development server, press ctrl +c in terminal
+## Clean-up
+
+* Stop development server, press ctrl +c in terminal
 
 `ctrl + c`
 
-Exit from container
+* Exit from container
 
 `exit`
 
-Remove container using docker-compose
+* Remove container using docker-compose
 
 `docker-compose down`
 
