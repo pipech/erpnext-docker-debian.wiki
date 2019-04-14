@@ -15,7 +15,7 @@ Go to web browser and access ERPNext
 
 `http://localhost:8000`
 
-Login Credentials
+## Login Credentials
 
 * Website
 
