@@ -1,6 +1,6 @@
 This setup is the most easy and straightforward way to run ERPNext on Docker, it will run pre-build docker image from Docker hub.
 
-## Usage
+## Setup
 Pull image
 
 `docker pull pipech/erpnext-docker-debian:mas-py3-latest`
