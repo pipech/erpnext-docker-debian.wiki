@@ -194,3 +194,11 @@ Config mysql
 `docker exec -it <mysql_container_id> bash`
 
 `mysql -u "root" "-p<your_password>" < "/home/init.sql"`
+
+
+## More Options
+
+* [Install custom app](https://github.com/pipech/erpnext-docker-debian/wiki/Create-ERPNext-Image-With-Custom-Apps)
+* [Backing up docker volume](https://github.com/pipech/erpnext-docker-debian/wiki/Backup-Docker-Volume)
+
+* [Setup up monitoring tools](https://github.com/pipech/erpnext-docker-debian/wiki/Setting-up-Monitoring-Tools)
