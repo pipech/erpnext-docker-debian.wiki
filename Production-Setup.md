@@ -1,11 +1,11 @@
 In this setup we use the same ERPNext image as we use in trial setup and configure it to run production. Instead of running all service in single container we separate some and put it into 6 container and, most important, separate data volumes from container to docker volumes.
 
-1. frappe
-2. mariadb
-3. redis cache
-4. redis queue
-5. redis socketio
-6. traefik
+1. Frappe
+2. Mariadb
+3. Redis cache
+4. Redis queue
+5. Redis socketio
+6. Traefik
 
 **Note: Every time you want to update app or install new app on frappe image you have to create new frappe image.**
 
@@ -28,7 +28,7 @@ Change work directory
 
 `cd erpnext-docker-debian/production_setup`
 
-If you want to install custom app
+If you want to install custom app (optional)
 
 * Create custom app image
 
@@ -113,11 +113,12 @@ Go to web browser and access ERPNext via your domain
 
 Change administrator password by login in to http://yourdomain.com
 
-        ERPNext
-        User : Administrator
-        Pass : admin
+**ERPNext**
 
-Change MySQL password
+      User : Administrator
+      Pass : admin
+
+**Change MySQL password**
 
 `docker exec -it <mysql_container_id> mysql -u "root" "-p123"`
 
