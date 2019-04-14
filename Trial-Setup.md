@@ -1,5 +1,3 @@
-# Trial Setup
-
 This setup is the most easy and straightforward way to run ERPNext on Docker, it will run pre-build docker image from Docker hub.
 
 ## Usage
