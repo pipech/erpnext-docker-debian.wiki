@@ -53,15 +53,15 @@ Access mysql using MySQL Workbench
 
 ## Clean-up
 
-* Stop development server, press ctrl +c in terminal
+Stop development server, press ctrl +c in terminal
 
 `ctrl + c`
 
-* Exit from container
+Exit from container
 
 `exit`
 
-* Remove container using docker-compose
+Remove container using docker-compose
 
 `docker-compose down`
 
