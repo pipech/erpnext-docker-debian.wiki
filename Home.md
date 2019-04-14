@@ -33,6 +33,6 @@ To this > `docker run -it -p 8000:8000 -p 9000:9000 --name anything pipech/erpne
 ## Usage on AWS EC2
 Guide to setup EC2 instance for running erpnext-docker-debian image.
 
-* [Setup AWS EC2](https://pipech.github.io/erpnext-docker-debian/setup_ec2)
-* [Setup Node Exporter on AWS EC2](https://pipech.github.io/erpnext-docker-debian/setup_node_exporter_ec2)
+* [Setup AWS EC2](https://github.com/pipech/erpnext-docker-debian/wiki/Setup-Amazon-EC2)
+* [Setup Node Exporter on AWS EC2](https://github.com/pipech/erpnext-docker-debian/wiki/Setup-Node-Exporter-on-AWS-EC2)
 * [Backup AWS EC2 to AMI](https://github.com/pipech/aws-lambda-ami-backup)
