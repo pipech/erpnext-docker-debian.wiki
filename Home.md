@@ -8,7 +8,7 @@ There are 3 way to use [erpnext-docker-debian image](https://hub.docker.com/r/pi
 
 3. [Production setup](https://github.com/pipech/erpnext-docker-debian/wiki/Production-Setup) In this setup we use the same ERPNext image as we use in trial setup and config it to run production and instead of running all service in single container we separate some and put it into 8 container, and most important thing is it separate data volumes from container to docker volumes.
 
-In any command if there is `<something> `that means it just a name or container id you should change it to suit your environment.
+In any command if there is `<something>` that means it just a name or container id you should change it to suit your environment.
 
 Example :
 
