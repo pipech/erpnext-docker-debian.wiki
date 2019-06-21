@@ -2,7 +2,9 @@
 
 [Trial Setup](https://github.com/pipech/erpnext-docker-debian/wiki/Trial-Setup)
 
-[Development Setup](https://github.com/pipech/erpnext-docker-debian/wiki/Development-Setup)
+[Development Setup - Inside Container](https://github.com/pipech/erpnext-docker-debian/wiki/Development-setup-Inside-Container-with-VS-Code)
+
+[Development Setup (Depreciated)](https://github.com/pipech/erpnext-docker-debian/wiki/Development-Setup)
 
 [Production Setup](https://github.com/pipech/erpnext-docker-debian/wiki/Production-Setup)
 
