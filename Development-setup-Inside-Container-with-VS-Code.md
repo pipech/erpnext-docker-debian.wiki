@@ -55,6 +55,11 @@ Open Visual Studio Code Insider
 	User: administrator
 	Pass: 12345
 
+### Database connection As Root
+
+	User: root
+	Pass: travis
+
 ### Database connection
 
 	Host: localhost:3306
