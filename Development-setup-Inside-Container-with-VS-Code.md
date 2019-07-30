@@ -20,6 +20,10 @@ Pull image
 
 `docker pull pipech/erpnext-docker-debian:mas-py3-latest`
 
+## Make sure that EOL of `entrypoint.sh` file is LF
+
+ - **Please make sure that EOL of `entrypoint.sh` file is LF**, before build image or start container.
+
 ## Open folder
 
 Open Visual Studio Code Insider
