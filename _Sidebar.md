@@ -8,6 +8,7 @@
 
 [Production Setup](https://github.com/pipech/erpnext-docker-debian/wiki/Production-Setup)
 
+* [Install a Custom App](https://github.com/pipech/erpnext-docker-debian/wiki/Install-customer-app-using-GitLab-CI-CD-&-GitHub-Repository)
 * [Install a Custom App (Depreciated)](https://github.com/pipech/erpnext-docker-debian/wiki/Create-ERPNext-Image-With-Custom-Apps-(Depreciated))
 * [Backup Docker Volume](https://github.com/pipech/erpnext-docker-debian/wiki/Backup-Docker-Volume) 
 * [Setup Monitoring Tools](https://github.com/pipech/erpnext-docker-debian/wiki/Setting-up-Monitoring-Tools)
