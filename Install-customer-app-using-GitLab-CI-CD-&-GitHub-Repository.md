@@ -2,11 +2,16 @@
 
 In this setup we will use CI/CD from GitLab and our ERPNext custom app will host on GitHub
 
-There'll be 3 main step
+You can use config in [production_setup/custom_app_gitlab](https://github.com/pipech/erpnext-docker-debian/tree/master/production_setup/custom_app_gitlab) as a starting point
 
+There'll be 4 main step
+
+1. Create GitLab repository placing file inside [production_setup/custom_app_gitlab](https://github.com/pipech/erpnext-docker-debian/tree/master/production_setup/custom_app_gitlab) to root of repository
 1. Connect GitHub to GitLab & Config GitLab CI/CD environment
-2. On server sign-in with GitLab and Docker credential
-3. Install setup ERPNext site & secure database
+1. On server sign-in with GitLab and Docker credential
+1. Install setup ERPNext site & secure database
+
+For more detail on [GitLab CI/CD using Docker](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html)
 
 ## Connect GitHub to GitLab & Config GitLab CI/CD environment
 
@@ -40,6 +45,11 @@ Note: Make sure that your working branch is Protected Branches or else variable 
 
 1. Chage base image tag (If needed)
 2. Change App URL
+
+### 5. Triggered GitLab Pipeline
+
+1. Open Deployment Repository
+2. CI/CD > Pipelines > Run Pipeline
 
 ## On server sign-in with GitLab and Docker credential
 
