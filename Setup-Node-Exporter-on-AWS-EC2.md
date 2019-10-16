@@ -65,7 +65,9 @@ Create systemd service file for Node Exporter
   Run node_exporter by systemctl
 
 `sudo systemctl daemon-reload`
+
 `sudo systemctl start node_exporter`
+
 `sudo systemctl enable node_exporter`
 
 Restart server
@@ -75,4 +77,5 @@ Restart server
 Check node_exporter
 
 `sudo systemctl status node_exporter`
+
 `curl localhost:9100/metrics`
