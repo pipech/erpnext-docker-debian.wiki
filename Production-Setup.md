@@ -32,7 +32,7 @@ If you want to install custom app (optional)
 
 * Create custom app image
 
-* Change image of frappe service in production_setup/prd.yml
+* Change image of frappe service in production_setup/frappe.yml
 
       frappe:
           image: <docker_hub_username>/<docker_hub_repo_name>:<tag>
@@ -66,7 +66,7 @@ Create network
 
 `docker network create --driver overlay --scope swarm frappe_db`
 
-Deploy stack using prd.yml as prd1 stack (In production folder where prd.yml is)
+Deploy stack.
 
 `docker stack deploy -c proxy.yml <proxy_stack_name> `
 
@@ -166,9 +166,9 @@ Check service in frappe container, all 6 services should run with success
 ## Update image
 To update custom app frappe image please go to Update custom image
 
-Edit prd.yml file and run
+Edit frappe.yml file and run
 
-`docker stack deploy -c prd.yml`
+`docker stack deploy -c frappe.yml`
 
 ## Adding new site
 Call bash in frappe container
@@ -189,7 +189,7 @@ Add domain
 
         - NGINX_SERVER_NAME=example1.com
 
-* In production_setup/prd.yml
+* In production_setup/frappe.yml
 
         labels:
            - "traefik.frontend.rule=Host:example1.com"
