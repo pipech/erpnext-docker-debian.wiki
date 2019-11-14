@@ -81,7 +81,7 @@ For more detail on [GitLab CI/CD using Docker](https://docs.gitlab.com/ee/ci/doc
 ### 3. Clone Gitlab repository into Server
 
 1. `git config --global credential.helper store`
-2. `git pull https://git_repo_url`
+2. `git clone https://git_repo_url`
 3. Fill-in `Clone Token` Usename & Password when prompted
 
 ## Config Stack
