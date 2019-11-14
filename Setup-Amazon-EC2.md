@@ -1,7 +1,7 @@
 **Launch a new instance**
 
      AMI: Amazon Linux 2 AMI (HVM)
-     Type: [Minimum] t2.small (2GB of Ram)
+     Type: [Minimum] t2.medium (2GB of Ram)
      Storage: [Minimum] 16GB (8GB will bearly)
 
 **Update Security Group**
