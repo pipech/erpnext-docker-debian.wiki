@@ -24,7 +24,7 @@ For more detail on [GitLab CI/CD using Docker](https://docs.gitlab.com/ee/ci/doc
 ### 2. [Create Github Deploy Keys](https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys)
 
 1. Open App Repository
-2. Settings > Deply keys > Add Deploy keys
+2. Settings > Repository > Deploy keys > Add Deploy keys
 3. Copy contect from `id_rsa.pub` into Key field
 
 ### 3. [Create Gitlab CI/CD Variables](https://gitlab.com/help/ci/variables/README#custom-environment-variables)
