@@ -30,16 +30,15 @@ For more detail on [GitLab CI/CD using Docker](https://docs.gitlab.com/ee/ci/doc
 ### 3. [Create Gitlab CI/CD Variables](https://gitlab.com/help/ci/variables/README#custom-environment-variables)
 
 1. Open Deployment Repository
-2. Settings > CI/CD > Variables
-3. Add Variable
+1. Settings > CI/CD > Variables
+1. Add Variable
     - Type: File
     - Key: [`GITHUB_REPO`] - It's important to use this Key (Name) since it'll be reference in .gitlab-ci.yml
     - Value: Copy from `id_rsa` - "-----BEGIN RSA PRIVATE KEY-----..."
     - Protected: True
     - Mask: False
-4. Save variables
-
-Note: Make sure that your working branch is Protected Branches or else variable won't be available in CI/CD
+1. Save variables
+1. Make sure that your working branch is Protected Branches or else variable won't be available in CI/CD [Settings > Repository > Protected Branches]
 
 ### 4. Config Dockerfile
 
