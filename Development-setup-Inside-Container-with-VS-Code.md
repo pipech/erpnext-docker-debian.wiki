@@ -18,7 +18,7 @@ Clone repository
 
 Pull image
 
-`docker pull pipech/erpnext-docker-debian:mas-py3-latest`
+`docker pull pipech/erpnext-docker-debian:v12-py3-latest`
 
 ## Make sure that EOL of `entrypoint.sh` file is LF
 
