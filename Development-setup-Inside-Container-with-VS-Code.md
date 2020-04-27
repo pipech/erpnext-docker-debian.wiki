@@ -58,7 +58,7 @@ Open Visual Studio Code Insider
 ### Database connection As Root
 
 	User: root
-	Pass: travis
+	Pass: 12345
 
 ### Database connection
 
