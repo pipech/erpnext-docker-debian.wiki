@@ -6,7 +6,7 @@ There are 3 way to use [erpnext-docker-debian image](https://hub.docker.com/r/pi
 
 1. [Development Setup - Inside Container](https://github.com/pipech/erpnext-docker-debian/wiki/Development-setup-Inside-Container-with-VS-Code) This will setup develop environment inside container.
 
-1. [Development Setup (Depreciated)](https://github.com/pipech/erpnext-docker-debian/wiki/Development-Setup) This setup will share apps and sites folder to host machine so you could explore the code.
+1. [Development Setup (Depreciated)](https://github.com/pipech/erpnext-docker-debian/wiki/Development-Setup-(Depreciated)) This setup will share apps and sites folder to host machine so you could explore the code.
 
 1. [Production setup](https://github.com/pipech/erpnext-docker-debian/wiki/Production-Setup) In this setup we use the same ERPNext image as we use in trial setup and config it to run production and instead of running all service in single container we separate some and put it into 8 container, and most important thing is it separate data volumes from container to docker volumes.
 
